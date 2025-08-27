@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35208.52
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CSharp_OpenCV_Framework", "CSharp_OpenCV_Framework\CSharp_OpenCV_Framework.csproj", "{6EA881B2-D5BF-4697-82B2-59E5D5761E33}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6EA881B2-D5BF-4697-82B2-59E5D5761E33}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6EA881B2-D5BF-4697-82B2-59E5D5761E33}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6EA881B2-D5BF-4697-82B2-59E5D5761E33}.Debug|x64.ActiveCfg = Debug|x64
+		{6EA881B2-D5BF-4697-82B2-59E5D5761E33}.Debug|x64.Build.0 = Debug|x64
+		{6EA881B2-D5BF-4697-82B2-59E5D5761E33}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6EA881B2-D5BF-4697-82B2-59E5D5761E33}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6EA881B2-D5BF-4697-82B2-59E5D5761E33}.Release|x64.ActiveCfg = Release|x64
+		{6EA881B2-D5BF-4697-82B2-59E5D5761E33}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C1121D0B-C33A-40AB-B933-6CD6FA210484}
+	EndGlobalSection
+EndGlobal
